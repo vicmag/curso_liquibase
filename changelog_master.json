@@ -23,6 +23,11 @@
         "file": "scripts/tables/alter/004_add_phone_column.sql",
         "relativeToChangelogFile": true
       }
+    },
+    {
+      "include": {
+        "file": "scripts/tables/alter/005_rename_full_name.json"
+      }
     }
   ]
 }

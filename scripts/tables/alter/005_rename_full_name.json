@@ -1,0 +1,27 @@
+{
+  "databaseChangeLog": [
+    {
+      "changeSet": {
+        "id": "005-1",
+        "author": "instructor:demo",
+        "comment": "Renombrar columna full_name a complete_name",
+        "changes": [
+          {
+            "renameColumn": {
+              "tableName": "users",
+              "oldColumnName": "full_name",
+              "newColumnName": "complete_name"
+            }
+          }
+        ],
+        "rollback": {
+          "renameColumn": {
+            "tableName": "users",
+            "oldColumnName": "complete_name",
+            "newColumnName": "full_name"
+          }
+        }
+      }
+    }
+  ]
+}
