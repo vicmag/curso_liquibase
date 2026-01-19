@@ -1,0 +1,7 @@
+{
+  "schema_name": "public",
+  "company_name": "Demo Corporation",
+  "audit_enabled": true,
+  "default_charset": "UTF8",
+  "created_by": "instructor-demo"
+}

@@ -1,0 +1,11 @@
+{
+  "url": "jdbc:postgresql://localhost:5432/liquibase_demo",
+  "username": "liquibase_user",
+  "password": "liquibase_pass",
+  "driver": "org.postgresql.Driver",
+  "classpath": "./postgresql-42.7.3.jar",
+  "liquibaseSchemaName": "public",
+  "logLevel": "INFO",
+  "logFile": "target/liquibase/liquibase.log",
+  "outputFile": "target/liquibase/output.txt"
+}
